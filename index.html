@@ -52,6 +52,14 @@ h1{margin:18px 0 22px;font-size:40px;line-height:1.05;font-weight:700;text-align
 </main>
 
 <script>
+  // Bezoekers tellen met GoatCounter (anoniem, zonder cookies)
+  window.goatcounter = { path: function () {
+    var q = location.search;
+    return /\bnfc\b/.test(q) ? '/via-nfc' : /\bqr\b/.test(q) ? '/via-qr' : '/';
+  } };
+</script>
+<script data-goatcounter="https://davidnuyts.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
 {
   // ── Instellingen ──────────────────────────────────────────────
   // Optioneel: zet een video (mp4) naast dit bestand en vul de naam in, bv. 'david.mp4'.
@@ -73,6 +81,7 @@ h1{margin:18px 0 22px;font-size:40px;line-height:1.05;font-weight:700;text-align
       document.body.append(a); a.click(); a.remove();
       setTimeout(() => URL.revokeObjectURL(url), 4000);
       note.textContent = 'Open het bestand om David toe te voegen aan je contacten.';
+      try { window.goatcounter && goatcounter.count && goatcounter.count({ path: 'contact-bewaren', title: 'Contact bewaren', event: true }); } catch (e) {}
     } catch (e) {
       note.textContent = 'Bewaren lukt hier niet. Gsm: +32 477 29 33 23 · vast: +32 3 291 20 57 · werk: +32 3 231 07 31 · david.nuyts1@telenet.be · david@tresco.eu';
     }
