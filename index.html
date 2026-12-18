@@ -59,7 +59,8 @@ h1{margin:18px 0 22px;font-size:40px;line-height:1.05;font-weight:700;text-align
   // ──────────────────────────────────────────────────────────────
 
   const vcf = ['BEGIN:VCARD','VERSION:3.0','N:Nuyts;David;;;','FN:David Nuyts',
-    'TEL;TYPE=CELL:+32477293323','TEL;TYPE=VOICE:+3232912057','EMAIL;TYPE=HOME:david.nuyts1@telenet.be',
+    'TEL;TYPE=CELL:+32477293323','TEL;TYPE=VOICE:+3232912057','TEL;TYPE=WORK,VOICE:+3232310731',
+    'EMAIL;TYPE=HOME:david.nuyts1@telenet.be','EMAIL;TYPE=WORK:david@tresco.eu',
     'X-SOCIALPROFILE;TYPE=instagram;X-USER=jaca_flights:https://www.instagram.com/jaca_flights/',
     'NOTE:Instagram: @jaca_flights',
     'END:VCARD'].join('\r\n');
@@ -73,7 +74,7 @@ h1{margin:18px 0 22px;font-size:40px;line-height:1.05;font-weight:700;text-align
       setTimeout(() => URL.revokeObjectURL(url), 4000);
       note.textContent = 'Open het bestand om David toe te voegen aan je contacten.';
     } catch (e) {
-      note.textContent = 'Bewaren lukt hier niet. Gsm: +32 477 29 33 23 · vast: +32 3 291 20 57 · david.nuyts1@telenet.be';
+      note.textContent = 'Bewaren lukt hier niet. Gsm: +32 477 29 33 23 · vast: +32 3 291 20 57 · werk: +32 3 231 07 31 · david.nuyts1@telenet.be · david@tresco.eu';
     }
   });
 
